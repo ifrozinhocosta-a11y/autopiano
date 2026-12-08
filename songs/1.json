@@ -1,1 +1,13 @@
-
+{
+  "type": "keyboard_macro",
+  "name": "Teste",
+  "author": "Joker",
+  "events": [
+    {"t": 0.00, "key": "A", "state": "down"},
+    {"t": 0.10, "key": "A", "state": "up"},
+    {"t": 0.20, "key": "S", "state": "down"},
+    {"t": 0.30, "key": "S", "state": "up"},
+    {"t": 0.40, "key": "D", "state": "down"},
+    {"t": 0.50, "key": "D", "state": "up"}
+  ]
+}
