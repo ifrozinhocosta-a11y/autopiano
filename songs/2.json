@@ -2,7 +2,6 @@
   "type": "keyboard_macro",
   "name": "Interstellar - 93 BPM",
   "author": "Joker",
-  "tempo": 93,
   "events": [
     {
       "t": 0.0,
@@ -12,7 +11,7 @@
     {
       "t": 0.2323,
       "key": "U",
-      "state": "up"a
+      "state": "up"
     },
     {
       "t": 0.3226,
